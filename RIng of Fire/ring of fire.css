@@ -1,0 +1,63 @@
+/* background video styling */
+
+#videoBackground {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+/* heading styling */
+h1 {
+    color: white;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+    z-index: 1;
+    position: relative;
+}
+   /* audio controls styling */ 
+#audio {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    z-index: 1;
+}
+/* button styling */
+button {
+    background-color: lightcoral;
+    font-size: 20px;
+
+    box-shadow: 10px 10px 10px 10px  rgb(125, 149, 16);
+}
+/* center buttons */
+.buttons {
+    text-align: center;
+    margin-top: 20px;
+}
+/* image styling */
+.buttons  {
+    margin: 10px;
+}
+/* image styling */
+img {
+    border: 5px solid rgb(235, 236, 229);
+    border-radius: 10px;
+    box-shadow: 10px 10px 10px 10px  rgb(125, 149, 16);
+}
+
+/* footer styling */
+footer {
+  font-size: 24px;
+  background-color: orange;
+  border: 10px solid black;
+  text-align: center;
+  color: black;
+  margin-top: 30px;
+  padding: 10px;
+   box-shadow: 10px 10px 10px 10px  rgb(125, 149, 16);
+}
